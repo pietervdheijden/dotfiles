@@ -248,6 +248,6 @@ cpost() {
 
 # Claude Code with Opus. Functions (not aliases) so zsh-syntax-highlighting recognizes them as commands.
 # `command` bypasses alias expansion so these call the real binary, not the `claude` alias (see aliases.sh).
-opus()      { CLAUDE_CODE_EFFORT_LEVEL=medium command claude --model "claude-opus-5-5" "$@"; }
-opus-low()  { CLAUDE_CODE_EFFORT_LEVEL=low    command claude --model "claude-opus-5-5" "$@"; }
-opus-high() { CLAUDE_CODE_EFFORT_LEVEL=high   command claude --model "claude-opus-5-5" "$@"; }
+opus()      { CLAUDE_CODE_EFFORT_LEVEL=medium command claude --model "claude-opus-5-6" "$@"; }
+opus-low()  { CLAUDE_CODE_EFFORT_LEVEL=low    command claude --model "claude-opus-5-6" "$@"; }
+opus-high() { CLAUDE_CODE_EFFORT_LEVEL=high   command claude --model "claude-opus-5-6" "$@"; }
